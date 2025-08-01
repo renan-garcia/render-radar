@@ -1,0 +1,28 @@
+# Build outputs
+dist/
+build/
+
+# Dependencies
+node_modules/
+
+# Config files
+*.config.js
+*.config.ts
+
+# Documentation
+*.md
+
+# Git
+.git/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Cache
+.cache/
+.eslintcache
+*.tsbuildinfo
